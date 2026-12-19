@@ -1,0 +1,502 @@
+# ByteDump Script Index
+
+**Place:** szms_customs (`122247782020804`)  
+**Total scripts:** 228  
+**Generated:** 2026-11-03 04:23:04 UTC
+
+## ⚠️ Priority Hits (anti-cheat / controllers)
+
+| File | Type | Lines | Description |
+|------|------|-------|-------------|
+| `client.lua` ⚠️ | ModuleScript | 157 | ModuleScript — references Players |
+| `ConchClient.lua` ⚠️ | LocalScript | 51 | LocalScript (client) — references Players, ReplicatedStorage, TextChatService |
+| `ConsoleButtonController.lua` ⚠️ | LocalScript | 201 | LocalScript (client) — controller logic |
+| `DailyController.lua` ⚠️ | LocalScript | 2312 | LocalScript (client) — controller logic |
+| `DuelController.lua` ⚠️ | LocalScript | 1867 | LocalScript (client) — controller logic |
+| `EmoteController.lua` ⚠️ | LocalScript | 589 | LocalScript (client) — controller logic |
+| `GroupRewardClient.lua` ⚠️ | LocalScript | 281 | LocalScript (client) — references Players, ReplicatedStorage, GroupService, TweenService |
+| `HUDController.lua` ⚠️ | LocalScript | 874 | LocalScript (client) — controller logic |
+| `InventoryController.lua` ⚠️ | LocalScript | 1621 | LocalScript (client) — controller logic |
+| `KillFeedController.lua` ⚠️ | LocalScript | 295 | LocalScript (client) — controller logic |
+| `MapVoteController.lua` ⚠️ | LocalScript | 499 | LocalScript (client) — controller logic |
+| `MatchmakingController.lua` ⚠️ | LocalScript | 292 | LocalScript (client) — controller logic |
+| `MenuController.lua` ⚠️ | LocalScript | 462 | LocalScript (client) — controller logic |
+| `PanelController.lua` ⚠️ | LocalScript | 3526 | LocalScript (client) — controller logic |
+| `PickController.lua` ⚠️ | LocalScript | 474 | LocalScript (client) — controller logic |
+| `PlayController.lua` ⚠️ | LocalScript | 1815 | LocalScript (client) — controller logic |
+| `PlayerClient.lua` ⚠️ | LocalScript | 649 | LocalScript (client) — player logic |
+| `PlayerScriptsLoader.lua` ⚠️ | LocalScript | 4 | LocalScript (client) — player logic |
+| `RulesController.lua` ⚠️ | LocalScript | 181 | LocalScript (client) — controller logic |
+| `ServerInfoController.lua` ⚠️ | LocalScript | 30 | LocalScript (client) — controller logic |
+| `SettingsController.lua` ⚠️ | LocalScript | 3059 | LocalScript (client) — settings / config |
+| `ShopController.lua` ⚠️ | LocalScript | 2404 | LocalScript (client) — controller logic |
+| `SpectateController.lua` ⚠️ | LocalScript | 1288 | LocalScript (client) — controller logic |
+| `StatusController.lua` ⚠️ | LocalScript | 449 | LocalScript (client) — controller logic |
+| `TopBarController.lua` ⚠️ | LocalScript | 302 | LocalScript (client) — controller logic |
+| `TransitionController.lua` ⚠️ | LocalScript | 186 | LocalScript (client) — controller logic |
+| `WheelController.lua` ⚠️ | LocalScript | 1000 | LocalScript (client) — controller logic |
+| `YenController.lua` ⚠️ | LocalScript | 156 | LocalScript (client) — controller logic |
+
+## All Scripts
+
+| File | Type | Lines | Description |
+|------|------|-------|-------------|
+| `Abilities.lua` | ModuleScript | 197 | ModuleScript |
+| `action.lua` | ModuleScript | 26 | ModuleScript |
+| `AdminAnnouncements.lua` | LocalScript | 177 | LocalScript (client) — references Players, ReplicatedStorage, TweenService, SoundService |
+| `analysis.lua` | ModuleScript | 1604 | ModuleScript |
+| `api_version.lua` | ModuleScript | 8 | ModuleScript |
+| `api_version.lua` | ModuleScript | 8 | ModuleScript |
+| `app.lua` | ModuleScript | 232 | ModuleScript |
+| `apply.lua` | ModuleScript | 150 | ModuleScript |
+| `arguments.lua` | ModuleScript | 1180 | ModuleScript — references Players |
+| `ast.lua` | ModuleScript | 12 | ModuleScript |
+| `ast_2.lua` | ModuleScript | 4 | ModuleScript |
+| `AtomicBinding.lua` | ModuleScript | 291 | ModuleScript |
+| `auto.lua` | ModuleScript | 19 | ModuleScript |
+| `background.lua` | ModuleScript | 30 | ModuleScript |
+| `BallMotion.lua` | ModuleScript | 202 | ModuleScript |
+| `BallRenderer.lua` | LocalScript | 3532 | LocalScript (client) — references Players, RunService, CollectionService, ReplicatedStorage |
+| `BarrierCollision.lua` | LocalScript | 66 | LocalScript (client) — references Players, ReplicatedStorage |
+| `batch.lua` | ModuleScript | 30 | ModuleScript |
+| `bootstrap.lua` | ModuleScript | 139 | ModuleScript — references RunService |
+| `branch.lua` | ModuleScript | 44 | ModuleScript |
+| `CameraFloor.lua` | LocalScript | 47 | LocalScript (client) — camera logic |
+| `catppuccin.lua` | ModuleScript | 121 | ModuleScript |
+| `changed.lua` | ModuleScript | 24 | ModuleScript |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `CharacterSetup.lua` | LocalScript | 10 | LocalScript (client) — character logic |
+| `ChatTags.lua` | LocalScript | 127 | LocalScript (client) — chat system |
+| `cleanup.lua` | ModuleScript | 79 | ModuleScript |
+| `client.lua` ⚠️ | ModuleScript | 157 | ModuleScript — references Players |
+| `ClockHands.lua` | LocalScript | 141 | LocalScript (client) — references RunService |
+| `component.lua` | ModuleScript | 289 | ModuleScript |
+| `conch.lua` | ModuleScript | 4 | ModuleScript |
+| `Conch.lua` | ModuleScript | 4 | ModuleScript |
+| `conch_2.lua` | ModuleScript | 4 | ModuleScript |
+| `ConchClient.lua` ⚠️ | LocalScript | 51 | LocalScript (client) — references Players, ReplicatedStorage, TextChatService |
+| `ConchTypes.lua` | ModuleScript | 119 | ModuleScript — references Players, ReplicatedStorage |
+| `conditional.lua` | ModuleScript | 18 | ModuleScript |
+| `console.lua` | ModuleScript | 413 | ModuleScript — references Players, RunService |
+| `console_output.lua` | ModuleScript | 241 | ModuleScript — references UserInputService |
+| `ConsoleButtonController.lua` ⚠️ | LocalScript | 201 | LocalScript (client) — controller logic |
+| `constants.lua` | ModuleScript | 6 | ModuleScript |
+| `container.lua` | ModuleScript | 101 | ModuleScript |
+| `context.lua` | ModuleScript | 26 | ModuleScript |
+| `context_2.lua` | ModuleScript | 76 | ModuleScript |
+| `CrateConfig.lua` | ModuleScript | 126 | ModuleScript — configuration module |
+| `CrateOpening.lua` | LocalScript | 844 | LocalScript (client) — references Players, ReplicatedStorage, RunService, TweenService |
+| `create.lua` | ModuleScript | 90 | ModuleScript |
+| `CurrencyConfig.lua` | ModuleScript | 106 | ModuleScript — configuration module |
+| `CycloneFX.lua` | LocalScript | 1211 | LocalScript (client) — references Players, CollectionService, TweenService, ReplicatedStorage |
+| `DailyConfig.lua` | ModuleScript | 69 | ModuleScript — configuration module |
+| `DailyController.lua` ⚠️ | LocalScript | 2312 | LocalScript (client) — controller logic |
+| `Dash.lua` | LocalScript | 440 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DashVFX.lua` | ModuleScript | 418 | ModuleScript — references TweenService, Players, SoundService, Debris |
+| `defaults.lua` | ModuleScript | 98 | ModuleScript |
+| `derive.lua` | ModuleScript | 21 | ModuleScript |
+| `display.lua` | ModuleScript | 565 | ModuleScript |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DoubleJump.lua` | LocalScript | 114 | LocalScript (client) — references Players, UserInputService, RunService, ReplicatedStorage |
+| `DuelController.lua` ⚠️ | LocalScript | 1867 | LocalScript (client) — controller logic |
+| `DuelInvite.lua` | LocalScript | 555 | LocalScript (client) — references Players, ReplicatedStorage, TweenService, StarterGui |
+| `DuelLobbyHider.lua` | LocalScript | 759 | LocalScript (client) — references Players, ReplicatedStorage, RunService, CollectionService |
+| `DuelsTV.lua` | LocalScript | 549 | LocalScript (client) — references Players, ReplicatedStorage, CollectionService, TweenService |
+| `DuelTeams.lua` | ModuleScript | 56 | ModuleScript |
+| `effect.lua` | ModuleScript | 12 | ModuleScript — visual effects |
+| `EmoteController.lua` ⚠️ | LocalScript | 589 | LocalScript (client) — controller logic |
+| `Emotes.lua` | ModuleScript | 193 | ModuleScript |
+| `executor.lua` | ModuleScript | 405 | ModuleScript — references TextService, UserInputService |
+| `FadeWalls.lua` | LocalScript | 60 | LocalScript (client) — references Players |
+| `FFAInvite.lua` | LocalScript | 596 | LocalScript (client) — references Players, ReplicatedStorage, TweenService, StarterGui |
+| `flags.lua` | ModuleScript | 13 | ModuleScript |
+| `folder.lua` | ModuleScript | 116 | ModuleScript |
+| `GamepadCamera.lua` | LocalScript | 140 | LocalScript (client) — camera logic |
+| `GamepadClose.lua` | LocalScript | 103 | LocalScript (client) — references Players, ContextActionService, GamepadService |
+| `GamepadCursor.lua` | LocalScript | 214 | LocalScript (client) — references Players, ContextActionService, GamepadService, UserInputService |
+| `GamepadOptions.lua` | ModuleScript | 375 | ModuleScript — references Players |
+| `GamePasses.lua` | ModuleScript | 48 | ModuleScript |
+| `GiftIcon.lua` | ModuleScript | 95 | ModuleScript |
+| `GivenTagList.lua` | ModuleScript | 58 | ModuleScript |
+| `graph.lua` | ModuleScript | 459 | ModuleScript |
+| `GroupRewardClient.lua` ⚠️ | LocalScript | 281 | LocalScript (client) — references Players, ReplicatedStorage, GroupService, TweenService |
+| `guistate.lua` | ModuleScript | 144 | ModuleScript — UI / GUI logic |
+| `HalloweenLightFlicker.lua` | LocalScript | 79 | LocalScript (client) — references CollectionService, RunService |
+| `HalloweenLobby.lua` | LocalScript | 81 | LocalScript (client) — references CollectionService, RunService |
+| `Helper.lua` | ModuleScript | 14 | ModuleScript — helper functions |
+| `HitboxDebug.lua` | LocalScript | 441 | LocalScript (client) — references Players, RunService, UserInputService, CollectionService |
+| `Holograms.lua` | LocalScript | 143 | LocalScript (client) — references CollectionService, TweenService |
+| `HUDController.lua` ⚠️ | LocalScript | 874 | LocalScript (client) — controller logic |
+| `implicit_effect.lua` | ModuleScript | 115 | ModuleScript — visual effects |
+| `indexes.lua` | ModuleScript | 127 | ModuleScript |
+| `interval.lua` | ModuleScript | 24 | ModuleScript — references RunService |
+| `InventoryController.lua` ⚠️ | LocalScript | 1621 | LocalScript (client) — controller logic |
+| `Keybinds.lua` | ModuleScript | 389 | ModuleScript — references Players |
+| `KeyLabels.lua` | LocalScript | 36 | LocalScript (client) — references CollectionService, ReplicatedStorage |
+| `KillFeedController.lua` ⚠️ | LocalScript | 295 | LocalScript (client) — controller logic |
+| `Knockback.lua` | ModuleScript | 131 | ModuleScript — references Players, RunService |
+| `language.lua` | ModuleScript | 4 | ModuleScript |
+| `language.lua` | ModuleScript | 4 | ModuleScript |
+| `levenshtein_distance.lua` | ModuleScript | 59 | ModuleScript |
+| `lib.lua` | ModuleScript | 10 | ModuleScript |
+| `lib_2.lua` | ModuleScript | 132 | ModuleScript — references RunService |
+| `loading.lua` | ModuleScript | 32 | ModuleScript — loader |
+| `LoadingFX.lua` | ModuleScript | 2136 | ModuleScript — loader |
+| `LoadingScreen.lua` | LocalScript | 463 | LocalScript (client) — loader |
+| `LobbyFX.lua` | LocalScript | 291 | LocalScript (client) — references CollectionService, ReplicatedStorage, RunService |
+| `LobbyMusic.lua` | LocalScript | 194 | LocalScript (client) — references Players, SoundService, TweenService, Teams |
+| `LocalSettings.lua` | LocalScript | 188 | LocalScript (client) — settings / config |
+| `LowGraphics.lua` | LocalScript | 449 | LocalScript (client) — references Players, Lighting, RunService |
+| `MapSky.lua` | LocalScript | 251 | LocalScript (client) — references Players, Lighting, RunService, TweenService |
+| `MapVoteController.lua` ⚠️ | LocalScript | 499 | LocalScript (client) — controller logic |
+| `MatchmakingController.lua` ⚠️ | LocalScript | 292 | LocalScript (client) — controller logic |
+| `MenuController.lua` ⚠️ | LocalScript | 462 | LocalScript (client) — controller logic |
+| `MobileControls.lua` | LocalScript | 1049 | LocalScript (client) — enemy / AI logic |
+| `mount.lua` | ModuleScript | 19 | ModuleScript |
+| `Nametags.lua` | LocalScript | 520 | LocalScript (client) — references Players, ReplicatedStorage, TextService |
+| `net.lua` | ModuleScript | 315 | ModuleScript — references ReplicatedStorage, RunService |
+| `NoReset.lua` | LocalScript | 14 | LocalScript (client) — references StarterGui |
+| `Notifications.lua` | LocalScript | 226 | LocalScript (client) — references Players, ReplicatedStorage, TweenService |
+| `output.lua` | ModuleScript | 1896 | ModuleScript |
+| `pad.lua` | ModuleScript | 42 | ModuleScript |
+| `PanelController.lua` ⚠️ | LocalScript | 3526 | LocalScript (client) — controller logic |
+| `ParryGlow.lua` | LocalScript | 226 | LocalScript (client) — references CollectionService, Players, RunService, ReplicatedStorage |
+| `parse.lua` | ModuleScript | 7888 | ModuleScript |
+| `PartyInvite.lua` | LocalScript | 272 | LocalScript (client) — references Players, ReplicatedStorage, TweenService |
+| `PickController.lua` ⚠️ | LocalScript | 474 | LocalScript (client) — controller logic |
+| `PingPrompt.lua` | LocalScript | 483 | LocalScript (client) — references Players, ReplicatedStorage, TweenService, StarterGui |
+| `PlayController.lua` ⚠️ | LocalScript | 1815 | LocalScript (client) — controller logic |
+| `PlayerClient.lua` ⚠️ | LocalScript | 649 | LocalScript (client) — player logic |
+| `PlayerScriptsLoader.lua` ⚠️ | LocalScript | 4 | LocalScript (client) — player logic |
+| `PlaytimeConfig.lua` | ModuleScript | 51 | ModuleScript — configuration module |
+| `plugin_api.lua` | ModuleScript | 252 | ModuleScript — references RunService |
+| `QuestConfig.lua` | ModuleScript | 178 | ModuleScript — configuration module |
+| `read.lua` | ModuleScript | 12 | ModuleScript |
+| `Remote.lua` | ModuleScript | 96 | ModuleScript — remote events |
+| `RespawnCamera.lua` | LocalScript | 49 | LocalScript (client) — camera logic |
+| `root.lua` | ModuleScript | 44 | ModuleScript |
+| `RoundWinSound.lua` | LocalScript | 12 | LocalScript (client) — audio logic |
+| `RulesController.lua` ⚠️ | LocalScript | 181 | LocalScript (client) — controller logic |
+| `runtime_plugin_api.lua` | ModuleScript | 39 | ModuleScript |
+| `screen.lua` | ModuleScript | 14 | ModuleScript |
+| `semver.lua` | ModuleScript | 61 | ModuleScript |
+| `serde.lua` | ModuleScript | 1 | Empty bytecode |
+| `ServerInfoController.lua` ⚠️ | LocalScript | 30 | LocalScript (client) — controller logic |
+| `SettingsController.lua` ⚠️ | LocalScript | 3059 | LocalScript (client) — settings / config |
+| `SfxVolume.lua` | LocalScript | 59 | LocalScript (client) — references Players, SoundService, ReplicatedStorage |
+| `Shared.lua` | ModuleScript | 37 | ModuleScript |
+| `ShopController.lua` ⚠️ | LocalScript | 2404 | LocalScript (client) — controller logic |
+| `ShopUI.lua` | ModuleScript | 1432 | ModuleScript — UI / GUI logic |
+| `show.lua` | ModuleScript | 37 | ModuleScript |
+| `signal.lua` | ModuleScript | 46 | ModuleScript |
+| `Slant.lua` | ModuleScript | 440 | ModuleScript |
+| `SlantUI.lua` | LocalScript | 26 | LocalScript (client) — UI / GUI logic |
+| `SlashFX.lua` | ModuleScript | 378 | ModuleScript — references Players, ReplicatedStorage, SoundService, Debris |
+| `source.lua` | ModuleScript | 34 | ModuleScript |
+| `SpectateController.lua` ⚠️ | LocalScript | 1288 | LocalScript (client) — controller logic |
+| `SpeechBubble.lua` | ModuleScript | 111 | ModuleScript |
+| `SpinRewardDrop.lua` | LocalScript | 1713 | LocalScript (client) — references Players, ReplicatedStorage, RunService, TweenService |
+| `spring.lua` | ModuleScript | 268 | ModuleScript |
+| `src.lua` | ModuleScript | 333 | ModuleScript — references Players, RunService |
+| `src_2.lua` | ModuleScript | 79 | ModuleScript |
+| `src_3.lua` | ModuleScript | 55 | ModuleScript — references Players, UserInputService |
+| `state.lua` | ModuleScript | 13 | ModuleScript |
+| `state_2.lua` | ModuleScript | 19 | ModuleScript |
+| `StatNames.lua` | ModuleScript | 31 | ModuleScript |
+| `StatusController.lua` ⚠️ | LocalScript | 449 | LocalScript (client) — controller logic |
+| `StreakIcon.lua` | ModuleScript | 64 | ModuleScript — references AssetService |
+| `Subscription.lua` | ModuleScript | 24 | ModuleScript |
+| `suggestion.lua` | ModuleScript | 180 | ModuleScript |
+| `switch.lua` | ModuleScript | 106 | ModuleScript |
+| `SwordAura.lua` | LocalScript | 24 | LocalScript (client) — references CollectionService, Players |
+| `SwordStands.lua` | LocalScript | 190 | LocalScript (client) — references CollectionService, Players, ReplicatedStorage, RunService |
+| `SwordTrails.lua` | LocalScript | 105 | LocalScript (client) — references CollectionService, Players, RunService |
+| `SwordWings.lua` | LocalScript | 47 | LocalScript (client) — references CollectionService, Players, RunService |
+| `Tags.lua` | ModuleScript | 11 | ModuleScript |
+| `TeammateTag.lua` | LocalScript | 223 | LocalScript (client) — references Players, ReplicatedStorage |
+| `TeaserFloat.lua` | LocalScript | 20 | LocalScript (client) — references RunService |
+| `text.lua` | ModuleScript | 55 | ModuleScript |
+| `textbox.lua` | ModuleScript | 156 | ModuleScript |
+| `theme.lua` | ModuleScript | 82 | ModuleScript |
+| `Theme.lua` | ModuleScript | 115 | ModuleScript |
+| `ThemeSync.lua` | LocalScript | 14 | LocalScript (client) — references ReplicatedStorage |
+| `timeout.lua` | ModuleScript | 40 | ModuleScript |
+| `TitleShine.lua` | ModuleScript | 317 | ModuleScript — references RunService |
+| `TopBarController.lua` ⚠️ | LocalScript | 302 | LocalScript (client) — controller logic |
+| `TransitionController.lua` ⚠️ | LocalScript | 186 | LocalScript (client) — controller logic |
+| `treewalker.lua` | ModuleScript | 995 | ModuleScript |
+| `Trove.lua` | ModuleScript | 37 | ModuleScript |
+| `types.lua` | ModuleScript | 6 | ModuleScript |
+| `ui.lua` | ModuleScript | 4 | ModuleScript — UI / GUI logic |
+| `UIMotion.lua` | ModuleScript | 279 | ModuleScript — UI / GUI logic |
+| `UIPolish.lua` | LocalScript | 57 | LocalScript (client) — UI / GUI logic |
+| `UISize.lua` | ModuleScript | 7 | ModuleScript — UI / GUI logic |
+| `untrack.lua` | ModuleScript | 30 | ModuleScript |
+| `user.lua` | ModuleScript | 143 | ModuleScript — references RunService |
+| `values.lua` | ModuleScript | 138 | ModuleScript |
+| `vide.lua` | ModuleScript | 4 | ModuleScript |
+| `vide_2.lua` | ModuleScript | 6 | ModuleScript |
+| `visit.lua` | ModuleScript | 709 | ModuleScript |
+| `WheelConfig.lua` | ModuleScript | 127 | ModuleScript — configuration module |
+| `WheelController.lua` ⚠️ | LocalScript | 1000 | LocalScript (client) — controller logic |
+| `WheelDraw.lua` | ModuleScript | 107 | ModuleScript |
+| `WindowShape.lua` | ModuleScript | 575 | ModuleScript — references TextService, TweenService |
+| `YenController.lua` ⚠️ | LocalScript | 156 | LocalScript (client) — controller logic |
+| `YenIcon.lua` | ModuleScript | 53 | ModuleScript — references ReplicatedStorage |
+
+## Full Paths
+
+- `Abilities.lua` → `ReplicatedStorage.Shared.Abilities`
+- `action.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.action`
+- `AdminAnnouncements.lua` → `StarterPlayer.StarterPlayerScripts.AdminAnnouncements`
+- `analysis.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_language.0.4.0.conch_language.src.analysis`
+- `api_version.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.api_version`
+- `api_version.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.plugin_api.package_version`
+- `app.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.app`
+- `apply.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.apply`
+- `arguments.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.arguments`
+- `ast.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_language.0.4.0.conch_language.src.ast`
+- `ast_2.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_language.0.4.0.conch_language.src.ast.ast`
+- `AtomicBinding.lua` → `StarterPlayer.StarterPlayerScripts.RbxCharacterSounds.AtomicBinding`
+- `auto.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.util.auto`
+- `background.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.components.ui.background`
+- `BallMotion.lua` → `ReplicatedStorage.Shared.BallMotion`
+- `BallRenderer.lua` → `StarterPlayer.StarterPlayerScripts.BallRenderer`
+- `BarrierCollision.lua` → `StarterPlayer.StarterPlayerScripts.BarrierCollision`
+- `batch.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.batch`
+- `bootstrap.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.bootstrap`
+- `branch.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.branch`
+- `CameraFloor.lua` → `StarterPlayer.StarterPlayerScripts.CameraFloor`
+- `catppuccin.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.catppuccin`
+- `changed.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.changed`
+- `CharacterSetup.lua` → `untilthequietends.CharacterSetup`
+- `CharacterSetup.lua` → `StarterPlayer.StarterCharacterScripts.CharacterSetup`
+- `CharacterSetup.lua` → `ryltnc.CharacterSetup`
+- `CharacterSetup.lua` → `lowksouls.CharacterSetup`
+- `CharacterSetup.lua` → `justdevas.CharacterSetup`
+- `CharacterSetup.lua` → `Workspace.Katie1306xx.CharacterSetup`
+- `CharacterSetup.lua` → `Workspace.coldhazes.CharacterSetup`
+- `CharacterSetup.lua` → `Workspace.HatredforCursed.CharacterSetup`
+- `CharacterSetup.lua` → `nem4aaa.CharacterSetup`
+- `CharacterSetup.lua` → `ioverruminate.CharacterSetup`
+- `CharacterSetup.lua` → `wix3f.CharacterSetup`
+- `CharacterSetup.lua` → `wh0scares.CharacterSetup`
+- `CharacterSetup.lua` → `Workspace.LAZYJOVAN3.CharacterSetup`
+- `CharacterSetup.lua` → `cruiseIIe.CharacterSetup`
+- `CharacterSetup.lua` → `Workspace.l0wserr.CharacterSetup`
+- `ChatTags.lua` → `StarterPlayer.StarterPlayerScripts.ChatTags`
+- `cleanup.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.cleanup`
+- `client.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.client`
+- `ClockHands.lua` → `StarterPlayer.StarterPlayerScripts.ClockHands`
+- `component.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.util.component`
+- `conch.lua` → `ReplicatedStorage.Conch.roblox_packages.conch`
+- `Conch.lua` → `ReplicatedStorage.Conch`
+- `conch_2.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.roblox_packages.conch`
+- `ConchClient.lua` → `StarterPlayer.StarterPlayerScripts.ConchClient`
+- `ConchTypes.lua` → `ReplicatedStorage.Shared.ConchTypes`
+- `conditional.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.util.conditional`
+- `console.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.console`
+- `console_output.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.components.ui.console_output`
+- `ConsoleButtonController.lua` → `StarterGui.ConsoleButton.ConsoleButtonController`
+- `constants.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.constants`
+- `container.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.components.core.container`
+- `context.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.context`
+- `context_2.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.context`
+- `CrateConfig.lua` → `ReplicatedStorage.Shared.CrateConfig`
+- `CrateOpening.lua` → `StarterPlayer.StarterPlayerScripts.CrateOpening`
+- `create.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.create`
+- `CurrencyConfig.lua` → `ReplicatedStorage.Shared.CurrencyConfig`
+- `CycloneFX.lua` → `StarterPlayer.StarterPlayerScripts.CycloneFX`
+- `DailyConfig.lua` → `ReplicatedStorage.Shared.DailyConfig`
+- `DailyController.lua` → `StarterGui.DailyGui.DailyController`
+- `Dash.lua` → `StarterPlayer.StarterPlayerScripts.Dash`
+- `DashVFX.lua` → `ReplicatedStorage.Shared.DashVFX`
+- `defaults.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.defaults`
+- `derive.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.derive`
+- `display.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_language.0.4.0.conch_language.src.ast.display`
+- `DoubleJump.lua` → `wix3f.DoubleJump`
+- `DoubleJump.lua` → `justdevas.DoubleJump`
+- `DoubleJump.lua` → `ryltnc.DoubleJump`
+- `DoubleJump.lua` → `StarterPlayer.StarterCharacterScripts.DoubleJump`
+- `DoubleJump.lua` → `untilthequietends.DoubleJump`
+- `DoubleJump.lua` → `lowksouls.DoubleJump`
+- `DoubleJump.lua` → `Workspace.Katie1306xx.DoubleJump`
+- `DoubleJump.lua` → `Workspace.coldhazes.DoubleJump`
+- `DoubleJump.lua` → `Workspace.HatredforCursed.DoubleJump`
+- `DoubleJump.lua` → `nem4aaa.DoubleJump`
+- `DoubleJump.lua` → `Workspace.l0wserr.DoubleJump`
+- `DoubleJump.lua` → `cruiseIIe.DoubleJump`
+- `DoubleJump.lua` → `ioverruminate.DoubleJump`
+- `DoubleJump.lua` → `wh0scares.DoubleJump`
+- `DoubleJump.lua` → `Workspace.LAZYJOVAN3.DoubleJump`
+- `DuelController.lua` → `StarterGui.DuelHUD.DuelController`
+- `DuelInvite.lua` → `StarterPlayer.StarterPlayerScripts.DuelInvite`
+- `DuelLobbyHider.lua` → `StarterPlayer.StarterPlayerScripts.DuelLobbyHider`
+- `DuelsTV.lua` → `StarterPlayer.StarterPlayerScripts.DuelsTV`
+- `DuelTeams.lua` → `ReplicatedStorage.Shared.DuelTeams`
+- `effect.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.effect`
+- `EmoteController.lua` → `StarterGui.EmoteGui.EmoteController`
+- `Emotes.lua` → `ReplicatedStorage.Shared.Emotes`
+- `executor.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.components.ui.executor`
+- `FadeWalls.lua` → `StarterPlayer.StarterPlayerScripts.FadeWalls`
+- `FFAInvite.lua` → `StarterPlayer.StarterPlayerScripts.FFAInvite`
+- `flags.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.flags`
+- `folder.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.plugin_api.folder`
+- `GamepadCamera.lua` → `StarterPlayer.StarterPlayerScripts.GamepadCamera`
+- `GamepadClose.lua` → `StarterPlayer.StarterPlayerScripts.GamepadClose`
+- `GamepadCursor.lua` → `StarterPlayer.StarterPlayerScripts.GamepadCursor`
+- `GamepadOptions.lua` → `ReplicatedStorage.Shared.GamepadOptions`
+- `GamePasses.lua` → `ReplicatedStorage.Shared.GamePasses`
+- `GiftIcon.lua` → `ReplicatedStorage.Shared.GiftIcon`
+- `GivenTagList.lua` → `ReplicatedStorage.Shared.GivenTagList`
+- `graph.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.graph`
+- `GroupRewardClient.lua` → `StarterPlayer.StarterPlayerScripts.GroupRewardClient`
+- `guistate.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.util.guistate`
+- `HalloweenLightFlicker.lua` → `StarterPlayer.StarterPlayerScripts.HalloweenLightFlicker`
+- `HalloweenLobby.lua` → `StarterPlayer.StarterPlayerScripts.HalloweenLobby`
+- `Helper.lua` → `ReplicatedStorage.ServerModules.Class.Helper`
+- `HitboxDebug.lua` → `StarterPlayer.StarterPlayerScripts.HitboxDebug`
+- `Holograms.lua` → `StarterPlayer.StarterPlayerScripts.Holograms`
+- `HUDController.lua` → `StarterGui.CombatHUD.HUDController`
+- `implicit_effect.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.implicit_effect`
+- `indexes.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.indexes`
+- `interval.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.util.interval`
+- `InventoryController.lua` → `StarterGui.InventoryGui.InventoryController`
+- `Keybinds.lua` → `ReplicatedStorage.Shared.Keybinds`
+- `KeyLabels.lua` → `StarterPlayer.StarterPlayerScripts.KeyLabels`
+- `KillFeedController.lua` → `StarterGui.KillFeed.KillFeedController`
+- `Knockback.lua` → `ReplicatedStorage.Shared.Knockback`
+- `language.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.roblox_packages.language`
+- `language.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.roblox_packages.language`
+- `levenshtein_distance.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.levenshtein_distance`
+- `lib.lua` → `ReplicatedStorage.Conch.lib`
+- `lib_2.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.lib`
+- `loading.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.util.loading`
+- `LoadingFX.lua` → `ReplicatedFirst.LoadingScreen.LoadingFX`
+- `LoadingScreen.lua` → `ReplicatedFirst.LoadingScreen`
+- `LobbyFX.lua` → `StarterPlayer.StarterPlayerScripts.LobbyFX`
+- `LobbyMusic.lua` → `StarterGui.SideMenu.LobbyMusic`
+- `LocalSettings.lua` → `StarterPlayer.StarterPlayerScripts.LocalSettings`
+- `LowGraphics.lua` → `StarterPlayer.StarterPlayerScripts.LowGraphics`
+- `MapSky.lua` → `StarterPlayer.StarterPlayerScripts.MapSky`
+- `MapVoteController.lua` → `StarterGui.MapVote.MapVoteController`
+- `MatchmakingController.lua` → `StarterGui.SideMenu.MatchmakingController`
+- `MenuController.lua` → `StarterGui.SideMenu.MenuController`
+- `MobileControls.lua` → `StarterGui.CombatHUD.MobileControls`
+- `mount.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.mount`
+- `Nametags.lua` → `StarterPlayer.StarterPlayerScripts.Nametags`
+- `net.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.net`
+- `NoReset.lua` → `StarterPlayer.StarterPlayerScripts.NoReset`
+- `Notifications.lua` → `StarterGui.PlayMenu.Notifications`
+- `output.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.output`
+- `pad.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.components.core.pad`
+- `PanelController.lua` → `StarterGui.AdminPanel.PanelController`
+- `ParryGlow.lua` → `StarterPlayer.StarterPlayerScripts.ParryGlow`
+- `parse.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_language.0.4.0.conch_language.src.ast.parse`
+- `PartyInvite.lua` → `StarterGui.PlayMenu.PartyInvite`
+- `PickController.lua` → `StarterGui.DuelAbilityPick.PickController`
+- `PingPrompt.lua` → `StarterPlayer.StarterPlayerScripts.PingPrompt`
+- `PlayController.lua` → `StarterGui.PlayMenu.PlayController`
+- `PlayerClient.lua` → `StarterPlayer.StarterPlayerScripts.PlayerClient`
+- `PlayerScriptsLoader.lua` → `StarterPlayer.StarterPlayerScripts.PlayerScriptsLoader`
+- `PlaytimeConfig.lua` → `ReplicatedStorage.Shared.PlaytimeConfig`
+- `plugin_api.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.plugin_api`
+- `QuestConfig.lua` → `ReplicatedStorage.Shared.QuestConfig`
+- `read.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.read`
+- `Remote.lua` → `ReplicatedStorage.Shared.Remote`
+- `RespawnCamera.lua` → `StarterPlayer.StarterPlayerScripts.RespawnCamera`
+- `root.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.root`
+- `RoundWinSound.lua` → `StarterPlayer.StarterPlayerScripts.RoundWinSound`
+- `RulesController.lua` → `StarterGui.RulesGui.RulesController`
+- `runtime_plugin_api.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.runtime_plugin_api`
+- `screen.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.components.core.screen`
+- `semver.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.plugin_api.semver`
+- `serde.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.plugin_api.serde`
+- `ServerInfoController.lua` → `StarterGui.ServerInfo.ServerInfoController`
+- `SettingsController.lua` → `StarterGui.SettingsGui.SettingsController`
+- `SfxVolume.lua` → `StarterPlayer.StarterPlayerScripts.SfxVolume`
+- `Shared.lua` → `ReplicatedStorage.Shared`
+- `ShopController.lua` → `StarterGui.ShopGui.ShopController`
+- `ShopUI.lua` → `ReplicatedStorage.Shared.ShopUI`
+- `show.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.show`
+- `signal.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.signal`
+- `Slant.lua` → `ReplicatedStorage.Shared.Slant`
+- `SlantUI.lua` → `StarterPlayer.StarterPlayerScripts.SlantUI`
+- `SlashFX.lua` → `ReplicatedStorage.Shared.SlashFX`
+- `source.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.source`
+- `SpectateController.lua` → `StarterGui.SpectateHUD.SpectateController`
+- `SpeechBubble.lua` → `ReplicatedStorage.Shared.SpeechBubble`
+- `SpinRewardDrop.lua` → `StarterPlayer.StarterPlayerScripts.SpinRewardDrop`
+- `spring.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.spring`
+- `src.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src`
+- `src_2.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_language.0.4.0.conch_language.src`
+- `src_3.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src`
+- `state.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.state`
+- `state_2.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.state`
+- `StatNames.lua` → `ReplicatedStorage.Shared.StatNames`
+- `StatusController.lua` → `StarterGui.BladeHUD.StatusController`
+- `StreakIcon.lua` → `ReplicatedStorage.Shared.StreakIcon`
+- `Subscription.lua` → `ReplicatedStorage.Shared.Subscription`
+- `suggestion.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.components.ui.suggestion`
+- `switch.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.switch`
+- `SwordAura.lua` → `StarterPlayer.StarterPlayerScripts.SwordAura`
+- `SwordStands.lua` → `StarterPlayer.StarterPlayerScripts.SwordStands`
+- `SwordTrails.lua` → `StarterPlayer.StarterPlayerScripts.SwordTrails`
+- `SwordWings.lua` → `StarterPlayer.StarterPlayerScripts.SwordWings`
+- `Tags.lua` → `ReplicatedStorage.Shared.Tags`
+- `TeammateTag.lua` → `StarterPlayer.StarterPlayerScripts.TeammateTag`
+- `TeaserFloat.lua` → `StarterPlayer.StarterPlayerScripts.TeaserFloat`
+- `text.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.components.core.text`
+- `textbox.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.components.core.textbox`
+- `theme.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.src.theme`
+- `Theme.lua` → `ReplicatedStorage.Shared.Theme`
+- `ThemeSync.lua` → `StarterPlayer.StarterPlayerScripts.ThemeSync`
+- `timeout.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.timeout`
+- `TitleShine.lua` → `ReplicatedStorage.Shared.TitleShine`
+- `TopBarController.lua` → `StarterGui.TopBar.TopBarController`
+- `TransitionController.lua` → `StarterGui.PortalTransition.TransitionController`
+- `treewalker.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_language.0.4.0.conch_language.src.treewalker`
+- `Trove.lua` → `ReplicatedStorage.Shared.Trove`
+- `types.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.types`
+- `ui.lua` → `ReplicatedStorage.Conch.roblox_packages.ui`
+- `UIMotion.lua` → `ReplicatedStorage.Shared.UIMotion`
+- `UIPolish.lua` → `StarterPlayer.StarterPlayerScripts.UIPolish`
+- `UISize.lua` → `ReplicatedStorage.Shared.UISize`
+- `untrack.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.untrack`
+- `user.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch.0.4.0.conch.src.user`
+- `values.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide.values`
+- `vide.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_ui.0.4.0.conch_ui.roblox_packages.vide`
+- `vide_2.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.centau_vide@0.4.1.vide`
+- `visit.lua` → `ReplicatedStorage.Conch.roblox_packages..pesde.alicesaidhi+conch_language.0.4.0.conch_language.src.ast.visit`
+- `WheelConfig.lua` → `ReplicatedStorage.Shared.WheelConfig`
+- `WheelController.lua` → `StarterGui.WheelGui.WheelController`
+- `WheelDraw.lua` → `ReplicatedStorage.Shared.WheelDraw`
+- `WindowShape.lua` → `ReplicatedStorage.Shared.WindowShape`
+- `YenController.lua` → `StarterGui.SideMenu.YenController`
+- `YenIcon.lua` → `ReplicatedStorage.Shared.YenIcon`
